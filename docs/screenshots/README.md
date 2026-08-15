@@ -41,15 +41,19 @@ Vimshottari timeline shows a couple of completed mahadashas.
 
 Capture in this order; the filenames are what the root README expects.
 
-| File | Screen | What it needs to show |
-|---|---|---|
-| `01-home.png` | Home | Today's reading, with the signal chips visible |
-| `02-kundli.png` | Kundli | North Indian chart populated, planets legible |
-| `03-chart-wheel.png` | Kundli | The Western wheel view, scrolled to the wheel |
-| `04-dasha.png` | Dasha | Timeline with a current mahadasha highlighted |
-| `05-chat.png` | Chat | A question and a grounded answer, engine pill visible |
-| `06-matching.png` | Matching | Ashtakoot breakdown with per-koota scores |
-| `07-model.png` | AI Model | Model status, whether `TEMPLATES` or `MODEL ACTIVE` |
+| File | Screen | What it needs to show | Status |
+|---|---|---|---|
+| `01-home.png` | Home | Today's reading, with the signal chips visible | captured |
+| `02-kundli.png` | Kundli | North Indian chart populated, planets legible | captured |
+| `03-chart-wheel.png` | Kundli | Rashi chakra wheel plus the chart details table | captured |
+| `04-dasha.png` | Dasha | Timeline with the current mahadasha expanded | captured |
+| `05-chat.png` | Chat | A question and a grounded answer, engine pill visible | captured |
+| `06-matching.png` | Matching | Ashtakoot breakdown with per-koota scores | pending |
+| `07-model.png` | AI Model | Model status, whether `TEMPLATES` or `MODEL ACTIVE` | pending |
+
+The two pending shots need data the others do not: matching wants two complete
+partner entries, and the model screen sits behind Settings, which also renders the
+signed-in account's email address. Capture both with a throwaway account.
 
 ## Capturing
 
