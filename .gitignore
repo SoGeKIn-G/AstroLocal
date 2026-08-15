@@ -1,0 +1,27 @@
+*.iml
+.gradle/
+local.properties
+.idea/
+.DS_Store
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.keystore
+!debug.keystore
+
+# Firebase client config binds the build to one Firebase project. It ships inside the
+# APK so it is not a secret, but keeping it out of a public repo avoids pointing other
+# people's builds at this project's quota. Copy the .example alongside it to enable
+# cloud accounts — app/build.gradle.kts switches Firebase on when the real file exists.
+app/google-services.json
+
+# On-device LLM weights are downloaded at runtime, never committed
+*.task
+*.tflite
+*.gguf
+
+# Swiss Ephemeris data files are large; document how to fetch them instead
+*.se1
