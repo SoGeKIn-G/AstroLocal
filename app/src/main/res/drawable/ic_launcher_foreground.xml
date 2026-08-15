@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  A four-pointed star (the nakshatra motif) inside a ring of orbit dots.
+  Drawn as a vector so it stays crisp at every density and needs no bitmap assets.
+  The 108x108 viewport is the adaptive-icon standard; art stays inside the safe circle.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer orbit ring -->
+    <path
+        android:strokeWidth="1.6"
+        android:strokeAlpha="0.55"
+        android:pathData="M54,26 A28,28 0 1,1 53.9,26"
+        android:strokeColor="#F5C86A" />
+
+    <!-- Orbit nodes at the cardinal points -->
+    <path android:fillColor="#F5C86A" android:pathData="M54,23.4 m-2.6,0 a2.6,2.6 0 1,0 5.2,0 a2.6,2.6 0 1,0 -5.2,0" />
+    <path android:fillColor="#9AA7FF" android:fillAlpha="0.9" android:pathData="M82,54 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0" />
+    <path android:fillColor="#E8743B" android:fillAlpha="0.9" android:pathData="M26,54 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0" />
+
+    <!-- Central four-pointed star with concave sides -->
+    <path
+        android:pathData="M54,30 C56.5,44 64,51.5 78,54 C64,56.5 56.5,64 54,78 C51.5,64 44,56.5 30,54 C44,51.5 51.5,44 54,30 Z">
+        <aapt:attr xmlns:aapt="http://schemas.android.com/aapt" name="android:fillColor">
+            <gradient
+                android:startX="30" android:startY="30"
+                android:endX="78" android:endY="78"
+                android:type="linear">
+                <item android:offset="0" android:color="#FFF3D0" />
+                <item android:offset="0.5" android:color="#F5C86A" />
+                <item android:offset="1" android:color="#E8A13B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Small companion star, for a little asymmetry -->
+    <path
+        android:fillColor="#9AA7FF"
+        android:pathData="M70,36 C70.9,40 72.6,41.7 76.6,42.6 C72.6,43.5 70.9,45.2 70,49.2 C69.1,45.2 67.4,43.5 63.4,42.6 C67.4,41.7 69.1,40 70,36 Z" />
+</vector>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Colours and typography live in Compose (ui/theme/Theme.kt). This XML theme only sets
+      the window background so the launch frame matches the app's night surface instead of
+      flashing white before Compose takes over.
+    -->
+    <style name="Theme.Nakshatra" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/launch_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
